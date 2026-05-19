@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rafael's Student Profile</title>
+</head>
+
+<body>
+    <header>
+        <h1>My Student Profile</h1>
+        <nav>
+            <ul>
+                <li><a href="index.html">Bio</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <h2>About Me</h2>
+        <img src="https://scontent.fmnl4-4.fna.fbcdn.net/v/t39.30808-6/699650844_2165684530849942_1431567606511348911_n.jpg?_nc_cat=102&ccb=1-7&_nc_sid=6ee11a&_nc_eui2=AeF3OCYqC8p9tKhyv_K2B5sRuQfTfR3d7LC5B9N9Hd3ssNYKyz193CwIIckDz5LcPsa8Kf3lyzKiGtT8-I3IQoP2&_nc_ohc=EYmTybxoKFQQ7kNvwFU-bVt&_nc_oc=AdqSJF56uiHcPpchDun8tUMH7wc-fnGfGgrH7DekyOtBRZ-UNGdVmcCPVWHZCSY0k-GwHWZ9yrRUkLHNuolxkZw1&_nc_zt=23&_nc_ht=scontent.fmnl4-4.fna&_nc_gid=0mg2F1WZXUZgQr-zWo7e9g&_nc_ss=7b2a8&oh=00_Af51qpWkAHZv9C9SI2VWb_J065Tio5yl2-2Pr5HRlLBRIQ&oe=6A12547F" width="250" alt="Rafael, IT Student" width="250">
+        <p>What's up! My name is Rafael. I'm an IT student currently diving deep into web development.</p>
+        <h3>My Hobbies & Interests</h3>
+        <ul>
+            <li>Full-body calisthenics</li>
+            <li>Gaming (League of Legends, Genshin Impact, Wuthering Waves)</li>
+            <li>Traditional character sketching and digital art</li>
+            <li>Coding in C++, Python, and Java</li>
+        </ul>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Rafael. All rights reserved.</p>
+    </footer>
+</body>
